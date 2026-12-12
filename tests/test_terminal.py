@@ -208,6 +208,9 @@ class CliTests(unittest.TestCase):
             os.write(master, b"q2")
             expect(b"vs round-1")
             os.write(master, b"q")
+            # Keep draining the PTY until the program leaves its alternate
+            # screen. TCSADRAIN can block on macOS while bytes are unread.
+            expect(b"\x1b[?25h\x1b[?1049l")
             self.assertEqual(p.wait(timeout=4), 0)
             self.assertEqual(termios.tcgetattr(slave), before)
         finally:
