@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retestbook"
+version = "0.1.0"
+description = "Offline terminal notebook for evidence, retests and client reports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "ATRACTØN"}]
+dependencies = []
+keywords = ["terminal", "evidence", "retesting", "reporting", "pentest"]
+
+[project.urls]
+Repository = "https://github.com/Atract0n/retestbook"
+Issues = "https://github.com/Atract0n/retestbook/issues"
+
+[project.scripts]
+retestbook = "retestbook.cli:main"
+
+[tool.setuptools]
+packages = ["retestbook"]

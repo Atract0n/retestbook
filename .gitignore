@@ -1,0 +1,10 @@
+.retestbook/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+reports/
+*.sqlite3*
+.DS_Store

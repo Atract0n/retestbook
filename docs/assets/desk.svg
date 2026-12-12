@@ -1,0 +1,431 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="627" viewBox="0 0 1220 627" role="img" aria-label="Keyboard tour. Compare rounds, filter, inspect and export.">
+<style>.scene{opacity:0}.main{opacity:1}@media (prefers-reduced-motion:no-preference){.scene{animation:show 20s linear infinite}@keyframes show{0%,19.99%{opacity:1}20%,100%{opacity:0}}}</style>
+<rect width="1220" height="627" rx="14" fill="#10151c"/>
+<g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16.5">
+<path d="M0 46h1220" stroke="#354253"/>
+<text x="27" y="30" fill="#8995a3">$ python -m retestbook demo</text>
+<g class="scene main" style="animation-delay:0s">
+<text x="1192" y="30" fill="#ff7747" text-anchor="end">Findings</text>
+<rect x="25" y="63" width="50" height="22" rx="3" fill="#ff6834"/>
+<text x="35" y="80" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#121419" font-weight="bold">///</text>
+<text x="85" y="80" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#f9f7f1" font-weight="bold">RETESTBOOK</text>
+<text x="205" y="80" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">v0.1.0</text>
+<rect x="1135" y="63" width="60" height="22" rx="3" fill="#ff6834"/>
+<text x="1145" y="80" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#121419" font-weight="bold">DEMO</text>
+<text x="315" y="80" textLength="160" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">Northwind Studio</text>
+<path d="M25 97h1170" stroke="#354253"/>
+<text x="25" y="126" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#f9f7f1" font-weight="bold">6</text>
+<text x="45" y="126" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">TOTAL</text>
+<text x="235" y="126" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#f4c578" font-weight="normal">3</text>
+<text x="255" y="126" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">OPEN</text>
+<text x="455" y="126" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">1</text>
+<text x="475" y="126" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">REOPENED</text>
+<text x="675" y="126" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">2</text>
+<text x="695" y="126" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">FIXED</text>
+<text x="915" y="126" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">━━━━━</text>
+<path d="M965 120h110" stroke="#354253"/>
+<text x="1095" y="126" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">33% fixed</text>
+<path d="M25 143h1170" stroke="#354253"/>
+<rect x="25" y="155" width="120" height="22" rx="3" fill="#eeeae6"/>
+<text x="35" y="172" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#0d1117" font-weight="bold">1 Findings</text>
+<text x="165" y="172" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">2 Compare</text>
+<text x="285" y="172" textLength="140" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">o sort by risk</text>
+<text x="1075" y="172" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">6/6 rows</text>
+<text x="25" y="195" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">/ search</text>
+<text x="875" y="195" textLength="110" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">r all risks</text>
+<text x="1035" y="195" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">s all states</text>
+<path d="M25 212h1170" stroke="#354253"/>
+<path d="M790 224v23" stroke="#354253"/>
+<text x="805" y="241" textLength="280" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">RB-001  /  HIGH  /  REOPENED</text>
+<text x="45" y="241" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">ID</text>
+<text x="125" y="241" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RISK</text>
+<text x="225" y="241" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">FINDING</text>
+<text x="655" y="241" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">STATE</text>
+<path d="M790 247v23" stroke="#354253"/>
+<text x="805" y="264" textLength="380" lengthAdjust="spacingAndGlyphs" fill="#f9f7f1" font-weight="bold">Access review missing for former staff</text>
+<text x="25" y="264" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">›</text>
+<text x="45" y="264" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">RB-001</text>
+<text x="125" y="264" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">HIGH</text>
+<rect x="225" y="247" width="420" height="22" rx="3" fill="#374351"/>
+<text x="225" y="264" textLength="380" lengthAdjust="spacingAndGlyphs" fill="#fff9ef" font-weight="bold">Access review missing for former staff</text>
+<text x="655" y="264" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">REOPENED</text>
+<path d="M790 270v23" stroke="#354253"/>
+<text x="805" y="287" textLength="180" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">Identity  ·  Jules</text>
+<text x="225" y="287" textLength="180" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Identity  /  Jules</text>
+<path d="M790 293v23" stroke="#354253"/>
+<text x="805" y="310" textLength="260" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">round-1   fixed → reopened</text>
+<text x="45" y="310" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RB-005</text>
+<text x="125" y="310" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">HIGH</text>
+<text x="225" y="310" textLength="310" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Audit events missing timestamps</text>
+<text x="655" y="310" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">OPEN</text>
+<path d="M790 316v23" stroke="#354253"/>
+<text x="225" y="333" textLength="160" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Portal  /  Imani</text>
+<path d="M790 339v23" stroke="#354253"/>
+<text x="805" y="356" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">TIMELINE</text>
+<text x="45" y="356" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RB-004</text>
+<text x="125" y="356" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#f4c578" font-weight="normal">MEDIUM</text>
+<text x="225" y="356" textLength="300" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Recovery drill has no sign-off</text>
+<text x="655" y="356" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">OPEN</text>
+<path d="M790 362v23" stroke="#354253"/>
+<text x="805" y="379" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">#6   FAIL   2026-12-12 12:00 UTC</text>
+<text x="225" y="379" textLength="180" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Operations  /  Lee</text>
+<path d="M790 385v23" stroke="#354253"/>
+<text x="805" y="402" textLength="300" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Two new sample records have no</text>
+<text x="45" y="402" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RB-006</text>
+<text x="125" y="402" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">INFO</text>
+<text x="225" y="402" textLength="310" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Help page references old policy</text>
+<text x="655" y="402" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">OPEN</text>
+<path d="M790 408v23" stroke="#354253"/>
+<text x="805" y="425" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">reviewer.</text>
+<text x="225" y="425" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Docs  /  Sol</text>
+<path d="M790 431v23" stroke="#354253"/>
+<text x="805" y="448" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">#5   PASS   2026-12-12 12:00 UTC</text>
+<text x="45" y="448" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RB-002</text>
+<text x="125" y="448" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#f4c578" font-weight="normal">MEDIUM</text>
+<text x="225" y="448" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Archive retention exceeds policy</text>
+<text x="655" y="448" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">FIXED</text>
+<path d="M790 454v23" stroke="#354253"/>
+<text x="805" y="471" textLength="370" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Review complete for the first sample.</text>
+<text x="225" y="471" textLength="150" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Billing  /  Sam</text>
+<path d="M790 477v23" stroke="#354253"/>
+<text x="805" y="494" textLength="350" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">#1   CREATED   2026-12-12 12:00 UTC</text>
+<text x="45" y="494" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RB-003</text>
+<text x="125" y="494" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">LOW</text>
+<text x="225" y="494" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Missing owner on support exports</text>
+<text x="655" y="494" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">FIXED</text>
+<path d="M790 500v23" stroke="#354253"/>
+<text x="225" y="517" textLength="160" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Support  /  Dani</text>
+<path d="M25 534h1170" stroke="#354253"/>
+<text x="25" y="563" textLength="420" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">In-memory demo · changes disappear on exit</text>
+<text x="25" y="586" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">↑↓</text>
+<text x="55" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">move</text>
+<text x="115" y="586" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">Enter</text>
+<text x="175" y="586" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">detail</text>
+<text x="255" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">:</text>
+<text x="275" y="586" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">actions</text>
+<text x="365" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">/</text>
+<text x="385" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">find</text>
+<text x="445" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">?</text>
+<text x="465" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">keys</text>
+<text x="525" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">q</text>
+<text x="545" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">quit</text>
+<text x="605" y="586" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">Tab</text>
+<text x="645" y="586" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">compare</text>
+<text x="735" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">c</text>
+<text x="755" y="586" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">clear</text>
+<text x="825" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">d</text>
+<text x="845" y="586" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">change</text>
+<text x="925" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">o</text>
+<text x="945" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">sort</text>
+<text x="1005" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">p</text>
+<text x="1025" y="586" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">project</text>
+<text x="25" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">a</text>
+<text x="45" y="609" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">add</text>
+<text x="95" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">t</text>
+<text x="115" y="609" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">retest</text>
+<text x="195" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">m</text>
+<text x="215" y="609" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">mark</text>
+<text x="275" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">x</text>
+<text x="295" y="609" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">export</text>
+<text x="375" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">e</text>
+<text x="395" y="609" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">evidence</text>
+<text x="495" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">v</text>
+<text x="515" y="609" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">verify</text>
+<text x="595" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">n</text>
+<text x="615" y="609" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">note</text>
+<text x="675" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">b</text>
+<text x="695" y="609" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">baseline</text>
+</g>
+<g class="scene" style="animation-delay:-16s">
+<text x="1192" y="30" fill="#ff7747" text-anchor="end">2   Compare</text>
+<rect x="25" y="63" width="50" height="22" rx="3" fill="#ff6834"/>
+<text x="35" y="80" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#121419" font-weight="bold">///</text>
+<text x="85" y="80" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#f9f7f1" font-weight="bold">RETESTBOOK</text>
+<text x="205" y="80" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">v0.1.0</text>
+<rect x="1135" y="63" width="60" height="22" rx="3" fill="#ff6834"/>
+<text x="1145" y="80" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#121419" font-weight="bold">DEMO</text>
+<text x="315" y="80" textLength="160" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">Northwind Studio</text>
+<path d="M25 97h1170" stroke="#354253"/>
+<text x="25" y="126" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">2</text>
+<text x="45" y="126" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">NEW</text>
+<text x="235" y="126" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">2</text>
+<text x="255" y="126" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">FIXED</text>
+<text x="455" y="126" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">1</text>
+<text x="475" y="126" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">REOPENED</text>
+<text x="675" y="126" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#f4c578" font-weight="normal">1</text>
+<text x="695" y="126" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">STILL OPEN</text>
+<text x="915" y="126" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">━━━━━</text>
+<path d="M965 120h110" stroke="#354253"/>
+<text x="1095" y="126" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">33% fixed</text>
+<path d="M25 143h1170" stroke="#354253"/>
+<text x="35" y="172" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">1 Findings</text>
+<rect x="155" y="155" width="110" height="22" rx="3" fill="#eeeae6"/>
+<text x="165" y="172" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#0d1117" font-weight="bold">2 Compare</text>
+<text x="285" y="172" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">vs round-1</text>
+<text x="1075" y="172" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">6/6 rows</text>
+<text x="25" y="195" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">/ search</text>
+<text x="875" y="195" textLength="110" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">r all risks</text>
+<text x="1035" y="195" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">s all states</text>
+<path d="M25 212h1170" stroke="#354253"/>
+<path d="M790 224v23" stroke="#354253"/>
+<text x="805" y="241" textLength="280" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">RB-001  /  HIGH  /  REOPENED</text>
+<text x="45" y="241" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">ID</text>
+<text x="125" y="241" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RISK</text>
+<text x="225" y="241" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">FINDING</text>
+<text x="655" y="241" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">CHANGE</text>
+<path d="M790 247v23" stroke="#354253"/>
+<text x="805" y="264" textLength="380" lengthAdjust="spacingAndGlyphs" fill="#f9f7f1" font-weight="bold">Access review missing for former staff</text>
+<text x="25" y="264" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">›</text>
+<text x="45" y="264" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">RB-001</text>
+<text x="125" y="264" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">HIGH</text>
+<rect x="225" y="247" width="420" height="22" rx="3" fill="#374351"/>
+<text x="225" y="264" textLength="380" lengthAdjust="spacingAndGlyphs" fill="#fff9ef" font-weight="bold">Access review missing for former staff</text>
+<text x="655" y="264" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">REOPENED</text>
+<path d="M790 270v23" stroke="#354253"/>
+<text x="805" y="287" textLength="180" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">Identity  ·  Jules</text>
+<text x="225" y="287" textLength="180" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Identity  /  Jules</text>
+<path d="M790 293v23" stroke="#354253"/>
+<text x="805" y="310" textLength="260" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">round-1   fixed → reopened</text>
+<text x="45" y="310" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RB-005</text>
+<text x="125" y="310" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">HIGH</text>
+<text x="225" y="310" textLength="310" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Audit events missing timestamps</text>
+<text x="655" y="310" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">NEW</text>
+<path d="M790 316v23" stroke="#354253"/>
+<text x="225" y="333" textLength="160" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Portal  /  Imani</text>
+<path d="M790 339v23" stroke="#354253"/>
+<text x="805" y="356" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">TIMELINE</text>
+<text x="45" y="356" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RB-004</text>
+<text x="125" y="356" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#f4c578" font-weight="normal">MEDIUM</text>
+<text x="225" y="356" textLength="300" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Recovery drill has no sign-off</text>
+<text x="655" y="356" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#f4c578" font-weight="normal">UNRESOLVED</text>
+<path d="M790 362v23" stroke="#354253"/>
+<text x="805" y="379" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">#6   FAIL   2026-12-12 12:00 UTC</text>
+<text x="225" y="379" textLength="180" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Operations  /  Lee</text>
+<path d="M790 385v23" stroke="#354253"/>
+<text x="805" y="402" textLength="300" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Two new sample records have no</text>
+<text x="45" y="402" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RB-006</text>
+<text x="125" y="402" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">INFO</text>
+<text x="225" y="402" textLength="310" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Help page references old policy</text>
+<text x="655" y="402" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">NEW</text>
+<path d="M790 408v23" stroke="#354253"/>
+<text x="805" y="425" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">reviewer.</text>
+<text x="225" y="425" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Docs  /  Sol</text>
+<path d="M790 431v23" stroke="#354253"/>
+<text x="805" y="448" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">#5   PASS   2026-12-12 12:00 UTC</text>
+<text x="45" y="448" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RB-002</text>
+<text x="125" y="448" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#f4c578" font-weight="normal">MEDIUM</text>
+<text x="225" y="448" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Archive retention exceeds policy</text>
+<text x="655" y="448" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">FIXED</text>
+<path d="M790 454v23" stroke="#354253"/>
+<text x="805" y="471" textLength="370" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Review complete for the first sample.</text>
+<text x="225" y="471" textLength="150" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Billing  /  Sam</text>
+<path d="M790 477v23" stroke="#354253"/>
+<text x="805" y="494" textLength="350" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">#1   CREATED   2026-12-12 12:00 UTC</text>
+<text x="45" y="494" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RB-003</text>
+<text x="125" y="494" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">LOW</text>
+<text x="225" y="494" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Missing owner on support exports</text>
+<text x="655" y="494" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">FIXED</text>
+<path d="M790 500v23" stroke="#354253"/>
+<text x="225" y="517" textLength="160" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Support  /  Dani</text>
+<path d="M25 534h1170" stroke="#354253"/>
+<text x="25" y="563" textLength="420" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">In-memory demo · changes disappear on exit</text>
+<text x="25" y="586" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">↑↓</text>
+<text x="55" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">move</text>
+<text x="115" y="586" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">Enter</text>
+<text x="175" y="586" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">detail</text>
+<text x="255" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">:</text>
+<text x="275" y="586" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">actions</text>
+<text x="365" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">/</text>
+<text x="385" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">find</text>
+<text x="445" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">?</text>
+<text x="465" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">keys</text>
+<text x="525" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">q</text>
+<text x="545" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">quit</text>
+<text x="605" y="586" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">Tab</text>
+<text x="645" y="586" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">compare</text>
+<text x="735" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">c</text>
+<text x="755" y="586" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">clear</text>
+<text x="825" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">d</text>
+<text x="845" y="586" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">change</text>
+<text x="925" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">o</text>
+<text x="945" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">sort</text>
+<text x="1005" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">p</text>
+<text x="1025" y="586" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">project</text>
+<text x="25" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">a</text>
+<text x="45" y="609" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">add</text>
+<text x="95" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">t</text>
+<text x="115" y="609" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">retest</text>
+<text x="195" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">m</text>
+<text x="215" y="609" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">mark</text>
+<text x="275" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">x</text>
+<text x="295" y="609" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">export</text>
+<text x="375" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">e</text>
+<text x="395" y="609" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">evidence</text>
+<text x="495" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">v</text>
+<text x="515" y="609" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">verify</text>
+<text x="595" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">n</text>
+<text x="615" y="609" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">note</text>
+<text x="675" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">b</text>
+<text x="695" y="609" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">baseline</text>
+</g>
+<g class="scene" style="animation-delay:-12s">
+<text x="1192" y="30" fill="#ff7747" text-anchor="end">/   Search</text>
+<rect x="25" y="63" width="50" height="22" rx="3" fill="#ff6834"/>
+<text x="35" y="80" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#121419" font-weight="bold">///</text>
+<text x="85" y="80" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#f9f7f1" font-weight="bold">RETESTBOOK</text>
+<text x="205" y="80" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">v0.1.0</text>
+<rect x="1135" y="63" width="60" height="22" rx="3" fill="#ff6834"/>
+<text x="1145" y="80" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#121419" font-weight="bold">DEMO</text>
+<text x="315" y="80" textLength="160" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">Northwind Studio</text>
+<path d="M25 97h1170" stroke="#354253"/>
+<text x="25" y="126" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">2</text>
+<text x="45" y="126" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">NEW</text>
+<text x="235" y="126" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">2</text>
+<text x="255" y="126" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">FIXED</text>
+<text x="455" y="126" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">1</text>
+<text x="475" y="126" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">REOPENED</text>
+<text x="675" y="126" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#f4c578" font-weight="normal">1</text>
+<text x="695" y="126" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">STILL OPEN</text>
+<text x="915" y="126" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">━━━━━</text>
+<path d="M965 120h110" stroke="#354253"/>
+<text x="1095" y="126" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#51dda1" font-weight="normal">33% fixed</text>
+<path d="M25 143h1170" stroke="#354253"/>
+<text x="35" y="172" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">1 Findings</text>
+<rect x="155" y="155" width="110" height="22" rx="3" fill="#eeeae6"/>
+<text x="165" y="172" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#0d1117" font-weight="bold">2 Compare</text>
+<text x="285" y="172" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">vs round-1</text>
+<text x="1075" y="172" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">1/6 rows</text>
+<text x="25" y="195" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">/ identity</text>
+<text x="875" y="195" textLength="110" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">r all risks</text>
+<text x="1035" y="195" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">s all states</text>
+<path d="M25 212h1170" stroke="#354253"/>
+<path d="M790 224v23" stroke="#354253"/>
+<text x="805" y="241" textLength="280" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">RB-001  /  HIGH  /  REOPENED</text>
+<text x="45" y="241" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">ID</text>
+<text x="125" y="241" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">RISK</text>
+<text x="225" y="241" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">FINDING</text>
+<text x="655" y="241" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">CHANGE</text>
+<path d="M790 247v23" stroke="#354253"/>
+<text x="805" y="264" textLength="380" lengthAdjust="spacingAndGlyphs" fill="#f9f7f1" font-weight="bold">Access review missing for former staff</text>
+<text x="25" y="264" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">›</text>
+<text x="45" y="264" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">RB-001</text>
+<text x="125" y="264" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">HIGH</text>
+<rect x="225" y="247" width="420" height="22" rx="3" fill="#374351"/>
+<text x="225" y="264" textLength="380" lengthAdjust="spacingAndGlyphs" fill="#fff9ef" font-weight="bold">Access review missing for former staff</text>
+<text x="655" y="264" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">REOPENED</text>
+<path d="M790 270v23" stroke="#354253"/>
+<text x="805" y="287" textLength="180" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">Identity  ·  Jules</text>
+<text x="225" y="287" textLength="180" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">Identity  /  Jules</text>
+<path d="M790 293v23" stroke="#354253"/>
+<text x="805" y="310" textLength="260" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">round-1   fixed → reopened</text>
+<path d="M790 316v23" stroke="#354253"/>
+<path d="M790 339v23" stroke="#354253"/>
+<text x="805" y="356" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">TIMELINE</text>
+<path d="M790 362v23" stroke="#354253"/>
+<text x="805" y="379" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">#6   FAIL   2026-12-12 12:00 UTC</text>
+<path d="M790 385v23" stroke="#354253"/>
+<text x="805" y="402" textLength="300" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Two new sample records have no</text>
+<path d="M790 408v23" stroke="#354253"/>
+<text x="805" y="425" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">reviewer.</text>
+<path d="M790 431v23" stroke="#354253"/>
+<text x="805" y="448" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">#5   PASS   2026-12-12 12:00 UTC</text>
+<path d="M790 454v23" stroke="#354253"/>
+<text x="805" y="471" textLength="370" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Review complete for the first sample.</text>
+<path d="M790 477v23" stroke="#354253"/>
+<text x="805" y="494" textLength="350" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">#1   CREATED   2026-12-12 12:00 UTC</text>
+<path d="M790 500v23" stroke="#354253"/>
+<path d="M25 534h1170" stroke="#354253"/>
+<text x="25" y="563" textLength="420" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">In-memory demo · changes disappear on exit</text>
+<text x="25" y="586" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">↑↓</text>
+<text x="55" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">move</text>
+<text x="115" y="586" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">Enter</text>
+<text x="175" y="586" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">detail</text>
+<text x="255" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">:</text>
+<text x="275" y="586" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">actions</text>
+<text x="365" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">/</text>
+<text x="385" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">find</text>
+<text x="445" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">?</text>
+<text x="465" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">keys</text>
+<text x="525" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">q</text>
+<text x="545" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">quit</text>
+<text x="605" y="586" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">Tab</text>
+<text x="645" y="586" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">compare</text>
+<text x="735" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">c</text>
+<text x="755" y="586" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">clear</text>
+<text x="825" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">d</text>
+<text x="845" y="586" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">change</text>
+<text x="925" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">o</text>
+<text x="945" y="586" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">sort</text>
+<text x="1005" y="586" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">p</text>
+<text x="1025" y="586" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">project</text>
+<text x="25" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">a</text>
+<text x="45" y="609" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">add</text>
+<text x="95" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">t</text>
+<text x="115" y="609" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">retest</text>
+<text x="195" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">m</text>
+<text x="215" y="609" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">mark</text>
+<text x="275" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">x</text>
+<text x="295" y="609" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">export</text>
+<text x="375" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">e</text>
+<text x="395" y="609" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">evidence</text>
+<text x="495" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">v</text>
+<text x="515" y="609" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">verify</text>
+<text x="595" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">n</text>
+<text x="615" y="609" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">note</text>
+<text x="675" y="609" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">b</text>
+<text x="695" y="609" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">baseline</text>
+</g>
+<g class="scene" style="animation-delay:-8s">
+<text x="1192" y="30" fill="#ff7747" text-anchor="end">↵   Inspect</text>
+<rect x="25" y="63" width="50" height="22" rx="3" fill="#ff6834"/>
+<text x="35" y="80" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#121419" font-weight="bold">///</text>
+<text x="85" y="80" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#f9f7f1" font-weight="bold">RETESTBOOK</text>
+<text x="205" y="80" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">v0.1.0</text>
+<rect x="1135" y="63" width="60" height="22" rx="3" fill="#ff6834"/>
+<text x="1145" y="80" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#121419" font-weight="bold">DEMO</text>
+<text x="315" y="80" textLength="160" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">Northwind Studio</text>
+<path d="M25 97h1170" stroke="#354253"/>
+<text x="35" y="126" textLength="280" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">RB-001  /  HIGH  /  REOPENED</text>
+<text x="35" y="149" textLength="380" lengthAdjust="spacingAndGlyphs" fill="#f9f7f1" font-weight="bold">Access review missing for former staff</text>
+<text x="35" y="172" textLength="180" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">Identity  ·  Jules</text>
+<text x="35" y="195" textLength="260" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">round-1   fixed → reopened</text>
+<text x="35" y="241" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">IMPACT</text>
+<text x="35" y="264" textLength="420" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Reviewers cannot confirm access has ended.</text>
+<text x="35" y="310" textLength="150" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">RECOMMENDED FIX</text>
+<text x="35" y="333" textLength="440" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Record an access review for every departure.</text>
+<text x="35" y="379" textLength="290" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">TIMELINE   /   0 fingerprints</text>
+<text x="35" y="402" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">#6   FAIL   2026-12-12 12:00 UTC</text>
+<text x="35" y="425" textLength="400" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Two new sample records have no reviewer.</text>
+<text x="35" y="471" textLength="320" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">#5   PASS   2026-12-12 12:00 UTC</text>
+<text x="35" y="494" textLength="370" lengthAdjust="spacingAndGlyphs" fill="#e1e6eb" font-weight="normal">Review complete for the first sample.</text>
+<text x="35" y="540" textLength="350" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">#1   CREATED   2026-12-12 12:00 UTC</text>
+<text x="25" y="609" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">↑↓</text>
+<text x="55" y="609" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">scroll</text>
+<text x="135" y="609" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">Esc</text>
+<text x="175" y="609" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">back</text>
+</g>
+<g class="scene" style="animation-delay:-4s">
+<text x="1192" y="30" fill="#ff7747" text-anchor="end">:   Commands</text>
+<rect x="25" y="63" width="50" height="22" rx="3" fill="#ff6834"/>
+<text x="35" y="80" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#121419" font-weight="bold">///</text>
+<text x="85" y="80" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#f9f7f1" font-weight="bold">RETESTBOOK</text>
+<text x="205" y="80" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">v0.1.0</text>
+<rect x="1135" y="63" width="60" height="22" rx="3" fill="#ff6834"/>
+<text x="1145" y="80" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#121419" font-weight="bold">DEMO</text>
+<text x="315" y="80" textLength="160" lengthAdjust="spacingAndGlyphs" fill="#81d7ff" font-weight="normal">Northwind Studio</text>
+<path d="M25 97h1170" stroke="#354253"/>
+<text x="35" y="126" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">COMMANDS</text>
+<text x="145" y="126" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#f9f7f1" font-weight="bold">› rep▎</text>
+<path d="M25 143h1170" stroke="#354253"/>
+<text x="25" y="172" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff7747" font-weight="normal">›</text>
+<text x="55" y="172" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">x</text>
+<rect x="135" y="155" width="560" height="22" rx="3" fill="#374351"/>
+<text x="135" y="172" textLength="260" lengthAdjust="spacingAndGlyphs" fill="#fff9ef" font-weight="bold">Export full project report</text>
+<text x="25" y="609" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">↑↓</text>
+<text x="55" y="609" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">choose</text>
+<text x="135" y="609" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">Enter</text>
+<text x="195" y="609" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">run</text>
+<text x="245" y="609" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#ff915a" font-weight="bold">Esc</text>
+<text x="285" y="609" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#a4b0bf" font-weight="normal">close</text>
+</g>
+</g></svg>
