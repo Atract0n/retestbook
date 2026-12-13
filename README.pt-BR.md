@@ -10,6 +10,8 @@ Use em avaliações autorizadas. O programa funciona offline com Python 3.10 ou 
 
 ## Experimente uma rodada
 
+**Versão portátil** · Baixe o [ZIP da versão](https://github.com/Atract0n/retestbook/releases), extraia o arquivo e execute `python retestbook.pyz demo` na pasta extraída. Você também pode executar o projeto direto do código-fonte.
+
 ```sh
 git clone https://github.com/Atract0n/retestbook.git
 cd retestbook

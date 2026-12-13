@@ -10,6 +10,8 @@ Use it for authorized assessments. It runs offline with Python 3.10+ and the sta
 
 ## Try a round
 
+**Portable version** · Download the [release ZIP](https://github.com/Atract0n/retestbook/releases), extract it, then run `python retestbook.pyz demo` in that folder. You can also run directly from source.
+
 ```sh
 git clone https://github.com/Atract0n/retestbook.git
 cd retestbook
