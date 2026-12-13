@@ -201,6 +201,8 @@ class CliTests(unittest.TestCase):
             self.fail(f"{text!r} missing: {seen[-400:]}")
         try:
             expect(b"TIMELINE")
+            input_flags = termios.ICANON | termios.ECHO
+            self.assertEqual(termios.tcgetattr(slave)[3] & input_flags, 0)
             os.write(master, b"/billing\r")
             expect(b"/ billing")
             os.write(master, b"\r")
@@ -212,7 +214,13 @@ class CliTests(unittest.TestCase):
             # screen. TCSADRAIN can block on macOS while bytes are unread.
             expect(b"\x1b[?25h\x1b[?1049l")
             self.assertEqual(p.wait(timeout=4), 0)
-            self.assertEqual(termios.tcgetattr(slave), before)
+            after = termios.tcgetattr(slave)
+            if sys.platform == "darwin":
+                # Darwin can set PENDIN when restoring canonical input.
+                # It is transient kernel state, not a terminal setting.
+                for attrs in (before, after):
+                    attrs[3] &= ~termios.PENDIN
+            self.assertEqual(after, before)
         finally:
             if p.poll() is None:
                 p.kill()
